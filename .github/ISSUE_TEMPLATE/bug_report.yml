@@ -16,8 +16,9 @@ body:
     options:
     - Current conditions or forecast
     - Searching for or saving places
-    - Maps
-    - Units, language or settings
+    - Weather API
+    - Account, API keys or plan (billing questions go to the private contact form)
+    - Units or settings
     - Layout or display
     - Something else
   validations:
@@ -57,8 +58,8 @@ body:
 - type: input
   id: device
   attributes:
-    label: Browser and operating system
-    placeholder: Firefox 140 on Windows 11
+    label: Browser or API client, and operating system
+    placeholder: Firefox 140 on Windows 11, or curl 8 on Ubuntu
   validations:
     required: true
 - type: textarea

@@ -29,8 +29,9 @@ body:
     options:
     - Current conditions or forecast
     - Searching for or saving places
-    - Maps
-    - Units, language or settings
+    - Weather API
+    - Account, API keys or plan (billing questions go to the private contact form)
+    - Units or settings
     - Layout or display
     - Something else
   validations:
